@@ -6,9 +6,9 @@ Fedkin, N., et al. Nitrogen Dioxide from Oil and Natural Gas Platforms along the
 Observations from Satellites and the SCOAPE-II Campaign. Submitted to *Journal of Geophysical Research: Atmospheres*.
 
 Each script has a SETTINGS block at the top with the input files, output files and the filters
-used in the paper.To use, edit the paths, then run the script with `python <script>.py`.
+used in the paper. To use, edit the paths, then run the script with `python <script>.py`.
 
-Additional code is currently being reviewed and will be uploaded before publication of the paper.
+Any remaining code for figures and obtaining the results in the study will be uploaded before publication of the paper.
 ## Scripts
 
 | Script | Produces | Main inputs |
