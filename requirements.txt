@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+netCDF4
+xarray
+basemap
